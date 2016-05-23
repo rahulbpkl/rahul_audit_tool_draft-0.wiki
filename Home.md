@@ -13,7 +13,7 @@ rat -h
 
 You will get the help page.
 
-#For Batch Checking hit 1 (Batch Checking is useful to automate the scanning process. Assume you have 100+ files)
+###For Batch Checking hit 1 (Batch Checking is useful to automate the scanning process. Assume you have 100+ files)
 
 ```
 Specify the output filename :
