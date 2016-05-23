@@ -13,35 +13,26 @@ rat -h
 
 You will get the help page.
 
-###For Batch Checking hit 1 (Batch Checking is useful to automate the scanning process. Assume you have 100+ files)
+#####Batch Checking 
+
+
+Batch Checking is useful to automate the scanning process. Assume you have 100+ files 
 
 ```
-Specify the output filename :
+rat -b <DirName>
 ```
 
-Here you have to specify a file name which will save the error report (Ex: errorlog.txt).
+Give a valid Directory location of the source code. (Ex: /Samples)
+
+It will generate a report of the coding violation present in the given directory. You can access the error log(errorlog.txt) which will be in the home folder.
+
+ 
+#####Single file Checking
+
+Single file Checking is useful when you are coding
 
 ```
-Enter the location to be scan :
-```
-Give a valid location of the source code. (Ex: /Samples)
-
-It will generate a report of the coding violation present in the given directory.
-
-```
-*****************************************************Main Menu********************************************
-1- Batch Checking
-2- Single file Checking
-3- Semi Auto-Fix
-4- Documentation
-5- Change output file
-6- Exit
-**********************************************************************************************************
-```
-For Single file Checking hit 2 (Single file Checking is useful when you have only one file)
-
-```
-Specify the output filename :
+rat -s <FileName>
 ```
 
 Here you have to specify a file name which will save the error report (Ex: errorlog.txt).
@@ -86,4 +77,3 @@ Do you want to continue (Y/N) ?
 Choose Y then it will automatically correct
 
 Some options you can see a message like "Not implemented". This tool is in the development phase and we will solve it soon.
-
