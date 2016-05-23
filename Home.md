@@ -5,25 +5,15 @@ For some rules RAT will do an auto fix.
 
 ##RAT manual
 
-Open terminal go to the directory where rat.jar is present and type
+Before starting the tool verify whether it is configured properly or not by typing rat -h in the terminal. If you are getting manpage properly then the configuration is proper.
 
 ```
-java -jar rat.jar
+rat -h
 ```
 
-You will get a menu like this
+You will get the help page.
 
-```
-*****************************************************Main Menu********************************************
-1- Batch Checking
-2- Single file Checking
-3- Semi Auto-Fix
-4- Documentation
-5- Change output file
-6- Exit
-**********************************************************************************************************
-```
-For Batch Checking hit 1 (Batch Checking is useful to automate the scanning process. Assume you have 100+ files)
+#For Batch Checking hit 1 (Batch Checking is useful to automate the scanning process. Assume you have 100+ files)
 
 ```
 Specify the output filename :
